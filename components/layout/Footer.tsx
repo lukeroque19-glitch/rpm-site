@@ -93,9 +93,14 @@ export default function Footer() {
           <p className="text-sm text-ink-muted">
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <p className="text-sm text-ink-muted">
-            Google Ads Management · Missed Call Text Back
-          </p>
+          <div className="flex items-center gap-5">
+            <Link href="/privacy" className="text-sm text-ink-muted transition-colors hover:text-ink">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="text-sm text-ink-muted transition-colors hover:text-ink">
+              Terms of Service
+            </Link>
+          </div>
         </div>
       </Container>
     </footer>
