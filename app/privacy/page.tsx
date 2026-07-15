@@ -20,9 +20,9 @@ export default function PrivacyPage() {
           <div>
             <h2 className="text-lg font-semibold text-ink">Who we are</h2>
             <p className="mt-2">
-              {site.name} (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;)
-              provides Google Ads management and missed-call text-back services
-              to local service businesses. This policy explains what
+               {site.name} (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;), owned
+              and operated by Luke Roque, provides Google Ads management and
+              missed-call text-back services to local service businesses. This policy explains what
               information we collect, how we use it, and the choices you have.
             </p>
           </div>
