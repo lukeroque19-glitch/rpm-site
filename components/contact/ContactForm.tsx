@@ -19,7 +19,7 @@ export default function ContactForm() {
       `Strategy call request — ${data.get("business") || data.get("name")}`
     );
     const body = encodeURIComponent(
-      `Name: ${data.get("name")}\nBusiness: ${data.get("business")}\nPhone: ${data.get("phone")}\nEmail: ${data.get("email")}\n\n${data.get("message")}`
+      `Name: ${data.get("name")}\nBusiness: ${data.get("business")}\nEmail: ${data.get("email")}\n\n${data.get("message")}`
     );
     window.location.href = `mailto:${site.email}?subject=${subject}&body=${body}`;
     setSubmitted(true);
@@ -58,18 +58,8 @@ export default function ContactForm() {
           </label>
           <input id="name" name="name" required placeholder="John Smith" className={inputCls} />
         </div>
-        <div className="sm:col-span-1">
-          <label htmlFor="business" className="mb-1.5 block text-sm font-medium">
-            Business
-          </label>
-          <input id="business" name="business" required placeholder="Smith Plumbing Co." className={inputCls} />
-        </div>
-        <div className="sm:col-span-1">
-          <label htmlFor="phone" className="mb-1.5 block text-sm font-medium">
-            Phone
-          </label>
-          <input id="phone" name="phone" type="tel" required placeholder="(555) 123-4567" className={inputCls} />
-        </div>
+        
+        
         <div className="sm:col-span-1">
           <label htmlFor="email" className="mb-1.5 block text-sm font-medium">
             Email
