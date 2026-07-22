@@ -53,13 +53,7 @@ export default function RootLayout({
         <Navbar />
         <main id="main">{children}</main>
         <Footer />
-        <Script
-          src="https://widgets.leadconnectorhq.com/loader.js"
-          data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
-          data-widget-id="6a56f85dc02522215a997ba5"
-          data-source="WEB_USER"
-          strategy="afterInteractive"
-        />
+        <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a60403609694f814a87664b" data-source="WEB_USER"></script>        
       </body>
     </html>
   );
